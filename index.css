@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cinzel", "Playfair Display", serif;
+
+  --color-deep-blue: #0A1F44;
+  --color-gold-metallic: #C9A227;
+  --color-bg-soft: #F4F6F9;
+  --color-whatsapp-green: #25D366;
+  --color-mj-blue: #005073;
+  --color-mj-dark-blue: #003b55;
+  --color-mj-green: #00C851;
+  --color-mj-hover-green: #00963d;
+  --color-mj-gray: #F2F2F2;
+  --color-petroleum: #0B1C2D;
+  --color-moss: #2E5C55;
+  --color-champagne: #E5C365;
+  --color-champagne-lux: #D4AF37;
+  --color-navy: #0A1F33;
+  --color-navy-dark: #05111A;
+  --color-orange: #D47A1F;
+  --color-beige-light: #FAF9F6;
+  --color-pure-white: #FFFFFF;
+  --color-soft-white: #F4F6F9;
+  --color-muted-text: #64748B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body { 
+    font-family: 'Montserrat', sans-serif; 
+    background-color: #F4F6F9; 
+    color: #0A1F44;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 { 
+    font-family: 'Cinzel', serif; 
+  }
+}
+
+/* Estilo de Input Solicitado */
+.custom-input {
+  background-color: #112d55;
+  color: #ffffff;
+  border: 1px solid #2f4f7f;
+}
+.custom-input::placeholder {
+  color: #cbd5e1;
+}
+
+/* Classes Utilitárias Faltantes */
+.section-padding { @apply py-20; }
+.section-respiro { @apply py-24; }
+.btn-standard { @apply px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-[10px] transition-all duration-300; }
+.btn-primary { @apply bg-[#C9A227] text-[#0B1C2D] hover:bg-white hover:shadow-lg; }
+.btn-petroleum { @apply bg-petroleum text-white px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-[10px] hover:bg-moss transition-all; }
+.btn-outline-lux { @apply border border-champagne text-champagne px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-[10px] hover:bg-champagne hover:text-petroleum transition-all; }
+.ultra-fine-divider { @apply h-[1px] w-24 bg-[#C9A227] my-6; }
+.divider-gold { @apply h-[1px] w-24 bg-[#C9A227] my-6; }
+.rounded-premium { @apply rounded-2xl; }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up {
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #C9A227 0%, #E5C365 50%, #C9A227 100%);
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.33); opacity: 0.7; }
+  80%, 100% { transform: scale(2.2); opacity: 0; }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
+  50% { transform: scale(1.08); box-shadow: 0 0 20px 10px rgba(37, 211, 102, 0); }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2.5s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s ease-in-out infinite;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: Remix: Advogado Ericelmo Cabral - Escritório de Alta Performance",
+  "description": "Landing page premium do escritório de advocacia do Advogado Ericelmo Cabral, com foco em solidez, confiança e excelência jurídica.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
